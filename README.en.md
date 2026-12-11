@@ -5,13 +5,13 @@
 [![Author](https://img.shields.io/badge/author-fallen--leaves-181717?logo=github&logoColor=white)](https://github.com/Fallen-leaves089)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8897--4831-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8897-4831)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/Fallen-leaves089/project-health-macos?label=release)](https://github.com/Fallen-leaves089/project-health-macos/releases/latest)
+[![Download](https://img.shields.io/github/v/release/Fallen-leaves089/project-health-macos?label=download)](https://github.com/Fallen-leaves089/project-health-macos/releases/latest)
 [![Verify](https://img.shields.io/github/actions/workflow/status/Fallen-leaves089/project-health-macos/verify.yml?branch=main&label=verify&logo=github)](https://github.com/Fallen-leaves089/project-health-macos/actions/workflows/verify.yml)
 [![Python](https://img.shields.io/badge/validation-Python%203.9%2B-blue?logo=python&logoColor=white)](#self-check)
 [![project-health-macos DOI](https://img.shields.io/badge/project--health--macos%20DOI-10.5281%2Fzenodo.24184442-blue)](https://doi.org/10.5281/zenodo.24184442)
 ![Platform](https://img.shields.io/badge/platform-macOS%20Apple%20Silicon-black?logo=apple&logoColor=white)
 
-**A macOS-only deep project health-check skill.** Extracted from the professional [project-health](https://github.com/Fallen-leaves089/project-health) workflow, keeping only the commands, architecture differences, permission boundaries, and hard-to-spot traps that matter on macOS.
+**Project Health macOS edition is a macOS-only deep project health-check skill.** Extracted from the [Project Health professional edition](https://github.com/Fallen-leaves089/project-health) workflow, keeping only the commands, architecture differences, permission boundaries, and hard-to-spot traps that matter on macOS.
 
 - Version: `1.1.1` ([changelog](CHANGELOG.md))
 - Platform: macOS
@@ -22,7 +22,7 @@
 
 Quick navigation: [Install](#install) · [Usage](#usage) · [Review workflow](#review-workflow) · [Self-check](#self-check) · [Layout](#layout) · [Download and signatures](#download-and-signatures) · [Citation](#citation) · [License and provenance](#license-and-provenance)
 
-Repository links: [Source](https://github.com/Fallen-leaves089/project-health-macos) · [Releases](https://github.com/Fallen-leaves089/project-health-macos/releases/latest) · [Changelog](CHANGELOG.md) · [Issues](https://github.com/Fallen-leaves089/project-health-macos/issues) · [Trial checklist](TRIAL.md) · [Branches and releases](BRANCHING.md) · [Security](SECURITY.md)
+Repository links: [Source](https://github.com/Fallen-leaves089/project-health-macos) · [Download](https://github.com/Fallen-leaves089/project-health-macos/releases/latest) · [Changelog](CHANGELOG.md) · [Issues](https://github.com/Fallen-leaves089/project-health-macos/issues) · [Trial checklist](TRIAL.md) · [Branches and releases](BRANCHING.md) · [Security](SECURITY.md)
 
 ## What it does
 
@@ -185,7 +185,7 @@ Every Chinese reference has a matching `.en.md` English companion.
 
 ## Download and signatures
 
-Download official artifacts from [GitHub Releases](https://github.com/Fallen-leaves089/project-health-macos/releases) and get `project-health-macos-<version>.zip`, `SHA256SUMS`, `SHA256SUMS.sig`, `allowed_signers`, and `release-signing-key.pub` together.
+Download official artifacts from the [GitHub download page](https://github.com/Fallen-leaves089/project-health-macos/releases) and get `project-health-macos-<version>.zip`, `SHA256SUMS`, `SHA256SUMS.sig`, `allowed_signers`, and `release-signing-key.pub` together.
 
 Check the release public-key fingerprint first:
 
